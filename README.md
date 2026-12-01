@@ -1,4 +1,4 @@
-﻿# Pipeline MLOps de bout en bout — Classification Breast Cancer
+﻿# Pipeline MLOps de bout en bout - Classification Breast Cancer
 
 **Auteur :** Aimé GOETSCHEL  
 **Dépôt :** https://github.com/Aimegoe/projetFinalMLOPS
