@@ -1,0 +1,11 @@
+﻿services:
+  api:
+    build: .
+    container_name: breast-cancer-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=/app/models/current/model.joblib
+      - MODEL_VERSION=${MODEL_VERSION:-v1}
+    volumes:
+      - ./models:/app/models:ro
