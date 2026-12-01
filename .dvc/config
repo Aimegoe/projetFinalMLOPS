@@ -1,4 +1,6 @@
 [core]
-    remote = localremote
+    remote = local_remote
 ['remote "localremote"']
     url = C:\Users\agoetsch\Documents\TP FINAL D\dvc-remote
+['remote "local_remote"']
+    url = ../../dvc_remote
